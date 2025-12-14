@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://ce7udnypxikty"]
 
-[ext_resource type="Script" uid="uid://w1ja2cosmaow" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://bglsdj0mcfqed" path="res://player.tscn" id="1_ig7tw"]
 
 [node name="Main" type="Node2D"]

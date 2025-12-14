@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://kj7cb0nw408p"]
 
-[ext_resource type="Script" uid="uid://ba26cdt66r3u6" path="res://obstacle.gd" id="1_aubd6"]
-[ext_resource type="Texture2D" uid="uid://c73j70rmhj6ry" path="res://R.png" id="2_vcivv"]
+[ext_resource type="Script" path="res://obstacle.gd" id="1_aubd6"]
+[ext_resource type="Texture2D" uid="uid://j2sb3b388f7t" path="res://R.jpg" id="2_nga4j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tyhon"]
 size = Vector2(157, 80)
@@ -10,9 +10,9 @@ size = Vector2(157, 80)
 script = ExtResource("1_aubd6")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(-1.52588e-05, 0)
-scale = Vector2(0.120624, 0.120624)
-texture = ExtResource("2_vcivv")
+position = Vector2(4.57764e-05, 0.499996)
+scale = Vector2(0.0314658, 0.0238834)
+texture = ExtResource("2_nga4j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(-0.5, 0)
